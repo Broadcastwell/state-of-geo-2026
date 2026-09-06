@@ -1,4 +1,4 @@
-# The 2026 State of Generative Engine Optimization — Open Datasets
+# The 2026 State of Generative Engine Optimization: open datasets
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21537014.svg)](https://doi.org/10.5281/zenodo.21537014)
 Supporting data for [The 2026 State of Generative Engine Optimization](https://broadcastwell.com/state-of-geo), published by Broadcastwell Research, v1.0, July 2026.
@@ -38,11 +38,11 @@ Between 18 and 23 July 2026 we ran 10 standardized buyer questions through a fro
 
 ### Data dictionary
 
-most_named_brands_top50.csv — every brand named across the 860 answers, ranked by total mentions. category_sweeps_present is the number of distinct category sweeps in which the brand appeared at least once.
+most_named_brands_top50.csv: every brand named across the 860 answers, ranked by total mentions. category_sweeps_present is the number of distinct category sweeps in which the brand appeared at least once.
 
-cited_source_domains_top100.csv — the 100 most-cited domains. type is a hand-assigned classification: vendor_authored, review_platform, analyst, independent_media, community, wikipedia, social.
+cited_source_domains_top100.csv: the 100 most-cited domains. type is a hand-assigned classification: vendor_authored, review_platform, analyst, independent_media, community, wikipedia, social.
 
-company_visibility_anonymized.csv — per-company results. Company identities are withheld and replaced with C01–C85. named_pct is the share of that company's 10 answers in which it was named; cited_pct the share in which its domain was cited as a source.
+company_visibility_anonymized.csv: per-company results. Company identities are withheld and replaced with C01 to C85. named_pct is the share of that company's 10 answers in which it was named; cited_pct the share in which its domain was cited as a source.
 
 ## Methodology
 
@@ -98,11 +98,11 @@ Full paper: [PAPER.md](PAPER.md)
 
 Datasets:
 
-- [challenger_visibility_v2.csv](challenger_visibility_v2.csv) — 85 rows. Per-company scores, leader score, gap, absence count.
+- [challenger_visibility_v2.csv](challenger_visibility_v2.csv): 85 rows. Per-company scores, leader score, gap, absence count.
 
-- [absence_questions_classified.csv](absence_questions_classified.csv) — 616 rows. Every absence question, verbatim, with its assigned shape and the company's visibility tier.
+- [absence_questions_classified.csv](absence_questions_classified.csv): 616 rows. Every absence question, verbatim, with its assigned shape and the company's visibility tier.
 
-- [absence_shape_by_tier.csv](absence_shape_by_tier.csv) — 4 rows. The aggregate table behind Finding 1.
+- [absence_shape_by_tier.csv](absence_shape_by_tier.csv): 4 rows. The aggregate table behind Finding 1.
 
 Method: one AI engine with live web search, one run per question. AI answers vary between runs and that variance was not measured. Treat the direction of each finding as the result, not the decimal. The sample is challenger-skewed by construction.
 
