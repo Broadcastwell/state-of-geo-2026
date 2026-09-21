@@ -84,7 +84,7 @@ Data released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). R
 
 ## Roadmap
 
-A Q4 2026 multi-engine edition will add ChatGPT, Perplexity, Claude and Google AI Overviews. Watch this repository for the release.
+The multi-engine edition is published as Volume III, v3.0, Cross-engine divergence, DOI [10.5281/zenodo.21789120](https://doi.org/10.5281/zenodo.21789120). Its paper, analysis and data are in [volume-iii/](volume-iii/). The earlier volumes retain their original methods and datasets.
 
 ## Volume II: The Absence Ladder
 
