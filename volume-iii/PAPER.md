@@ -4,7 +4,7 @@
 
 **Sairam Sivakumar**  
 Broadcastwell LLC, Indiana, United States  
-sairam@broadcastwell.com
+hello@broadcastwell.com
 
 Version 3.0 &middot; 2026-08-04  
 DOI (this version): `10.5281/zenodo.21789120`  
