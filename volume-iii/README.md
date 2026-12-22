@@ -1,7 +1,7 @@
 # Volume III — Cross-Engine Divergence
 
 Supporting data for **The 2026 State of Generative Engine Optimization, v3.0**,
-DOI `10.5281/zenodo.21789120`.
+DOI `10.5281/zenodo.25546513`.
 
 > **This repository is the corrected copy.** Four presentation defects — three
 > stale cross-references, a collection table that read as a contradiction, a
@@ -115,6 +115,6 @@ reproduced from the data.
 
 CC BY 4.0. Cite as:
 
-> Sivakumar, S. (2026). Divergence Survives a Length Control on Google AI Overviews and Vanishes on Claude. Measuring Vendor-Set Agreement Across Four AI Search Engines. The 2026 State of Generative Engine Optimization, v3.0. Zenodo. https://doi.org/10.5281/zenodo.21789120
+> Sivakumar, S. (2026). Divergence Survives a Length Control on Google AI Overviews and Vanishes on Claude. Measuring Vendor-Set Agreement Across Four AI Search Engines. The 2026 State of Generative Engine Optimization, v3.0. Zenodo. https://doi.org/10.5281/zenodo.25546513
 
-Prior versions: v1.0 `10.5281/zenodo.21537014`, v2.0 `10.5281/zenodo.21586091`.
+Prior versions: v1.0 `10.5281/zenodo.21537014`, v2.0 `10.5281/zenodo.21586091`. Their files are in `state-of-geo-2026-v2.0.zip` at [10.5281/zenodo.25546513](https://doi.org/10.5281/zenodo.25546513).

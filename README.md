@@ -1,6 +1,6 @@
 # The 2026 State of Generative Engine Optimization: open datasets
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21537014.svg)](https://doi.org/10.5281/zenodo.21537014)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21537013.svg)](https://doi.org/10.5281/zenodo.21537013)
 Supporting data for [The 2026 State of Generative Engine Optimization](https://broadcastwell.com/state-of-geo), published by Broadcastwell Research, v1.0, July 2026.
 
 Does AI name your company when buyers ask? [Check my company, free](https://app.broadcastwell.com/start?utm_source=github&utm_medium=social&utm_campaign=organic-dec26). We ask AI engines three questions your buyers ask. No card and no account needed.
@@ -68,7 +68,9 @@ Classification. The 100 most-cited domains (36% of all citations) were classifie
 
 ## Citation
 
-Broadcastwell Research (2026). The 2026 State of Generative Engine Optimization, v1.0. Zenodo. https://doi.org/10.5281/zenodo.21537014
+Broadcastwell Research (2026). The 2026 State of Generative Engine Optimization, v1.0. Zenodo. https://doi.org/10.5281/zenodo.21537013
+
+The DOI opens the newest record, Volume III. The data of Volumes I and II is there too, in the file `state-of-geo-2026-v2.0.zip`.
 
 ```bibtex
 @report{broadcastwell2026geo,
@@ -76,7 +78,7 @@ Broadcastwell Research (2026). The 2026 State of Generative Engine Optimization,
   author  = {{Broadcastwell Research}},
   year    = {2026},
   version = {1.0},
-  doi     = {10.5281/zenodo.21537014},
+  doi     = {10.5281/zenodo.21537013},
   url     = {https://broadcastwell.com/state-of-geo}
 ```
 
@@ -86,7 +88,7 @@ Data released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). R
 
 ## Roadmap
 
-The multi-engine edition is published as Volume III, v3.0, Cross-engine divergence, DOI [10.5281/zenodo.21789120](https://doi.org/10.5281/zenodo.21789120). Its paper, analysis and data are in [volume-iii/](volume-iii/). The earlier volumes retain their original methods and datasets.
+The multi-engine edition is published as Volume III, v3.0, Cross-engine divergence, DOI [10.5281/zenodo.25546513](https://doi.org/10.5281/zenodo.25546513). Its paper, analysis and data are in [volume-iii/](volume-iii/). The earlier volumes retain their original methods and datasets.
 
 ## Volume II: The Absence Ladder
 
@@ -114,7 +116,7 @@ Broadcastwell LLC · Indiana, USA · [hello@broadcastwell.com](mailto:hello@broa
 
 ## Volume III, v3.0 - Cross-engine divergence
 
-DOI 10.5281/zenodo.21789120 . Data, analysis and paper in `volume-iii/`
+DOI 10.5281/zenodo.25546513 . Data, analysis and paper in `volume-iii/`
 
 280 B2B software buyer questions across 40 categories, put to four production AI search products (ChatGPT, Claude, Perplexity, Google AI Overviews) on 4 August 2026, with a 25-question subsample re-run three times so engine-to-engine difference could be read against each engine's own run-to-run noise.
 
