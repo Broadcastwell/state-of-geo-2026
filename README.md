@@ -3,7 +3,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21537013.svg)](https://doi.org/10.5281/zenodo.21537013)
 Supporting data for [The 2026 State of Generative Engine Optimization](https://broadcastwell.com/state-of-geo), published by Broadcastwell Research, v1.0, July 2026.
 
-Does AI name your company when buyers ask? [Check my company, free](https://app.broadcastwell.com/start?utm_source=github&utm_medium=social&utm_campaign=organic-dec26). We ask AI engines three questions your buyers ask. No card and no account needed.
+Does AI name your company when buyers ask? [Check my company, free](https://app.broadcastwell.com/start?utm_source=github&utm_medium=social&utm_campaign=organic-dec26). We ask AI engines three questions your buyers might ask, and you can change each one. No card and no account needed.
 
 ## What this is
 
